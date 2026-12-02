@@ -6,7 +6,7 @@
 
 ## Quick start: Download → Drag → Ask
 
-1. **Download** the versioned skill ZIP from **Assets**, not **Source code**, when the release is published. A directly supplied ZIP can be used now. No visa documents are needed.
+1. **Download** the versioned skill ZIP from **Assets**, not **Source code**, on the [GitHub release page](https://github.com/ScriptSavvy/AustraliaVisaSkills/releases/tag/remaining_relative_visas). You can also use a directly supplied ZIP. No visa documents are needed.
 2. **Drag** it into your AI chat.
 3. **Ask:** “Please install this skill. Ask before replacing an existing copy. If you can’t install it, tell me whether you can use it in this chat.”
 
@@ -30,6 +30,6 @@ Extract and copy the entire **remaining-relative-visa-preparation** folder, so `
 
 ### Check, update or remove
 
-Smoke test in a fresh chat: “Use remaining-relative-visa-preparation. No personal data: explain what you cover and which references you consult. Do not assess an invented applicant.” Check that both notices come first. The optional online update check runs once on use, only with available and permitted web access. It neither updates the files nor checks visa rules. Older copies need a manual check. Once published, choose the attached skill ZIP under the exact stable release tag `remaining-relative-visas`. Compare installed and ZIP versions, back up the old folder, and deliberately replace only this skill if desired. Disable or remove only this skill, not case files. Open a new chat and smoke-test again.
+Smoke test in a fresh chat: “Use remaining-relative-visa-preparation. No personal data: explain what you cover and which references you consult. Do not assess an invented applicant.” Check that both notices come first. The optional online update check runs once on use, only with available and permitted web access. It neither updates the files nor checks visa rules. Older copies need a manual check. Choose the attached skill ZIP under the exact stable release tag `remaining_relative_visas`. If your installed copy is v0.1.0, use this page to check manually because that copy checks a different tag. Compare installed and ZIP versions, back up the old folder, and deliberately replace only this skill if desired. Disable or remove only this skill, not case files. Open a new chat and smoke-test again.
 
 Installer and Hermes documentation checked 1 December 2026. Host compatibility varies.

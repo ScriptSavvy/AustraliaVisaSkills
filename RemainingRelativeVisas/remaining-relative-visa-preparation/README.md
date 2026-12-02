@@ -6,10 +6,10 @@
 
 ## Quick start: Download → Drag → Ask
 
-1. **Download** the versioned skill ZIP from **Assets**, not **Source code**, when the GitHub release is published. If given the ZIP directly, use that copy. No visa records are needed to set up.
+1. **Download** the versioned skill ZIP from **Assets**, not **Source code**, on the [GitHub release page](https://github.com/ScriptSavvy/AustraliaVisaSkills/releases/tag/remaining_relative_visas). If given the ZIP directly, use that copy. No visa records are needed to set up.
 2. **Drag** it into your AI chat.
 3. **Ask:** “Please install this skill. Ask before replacing an existing copy. If you can’t install it, tell me whether you can use it in this chat.”
 
-GitHub release and repository CLI availability are pending publication. The [installation guide](INSTALL.md) has [other ways to install](INSTALL.md#other-ways-to-install), including a cross-agent CLI and manual fallback. See [how to use it](USAGE.md) and the [changelog](CHANGELOG.md).
+The attached release ZIP and the repository’s default branch can temporarily offer different versions. The [installation guide](INSTALL.md) has [other ways to install](INSTALL.md#other-ways-to-install), including a cross-agent CLI and manual fallback. See [how to use it](USAGE.md) and the [changelog](CHANGELOG.md).
 
-Version **0.1.0** covers **subclass 115 and subclass 835** in one skill. Create a checklist, review a family map and sponsor file, organise changes in a queued case, or read a redacted Department request. It does not determine visa eligibility, application validity or travel permission. Historic or exception determinations need verification of the law for the relevant dates; document preparation can continue. No applicant documents or government source files are bundled.
+Version **0.1.1** covers **subclass 115 and subclass 835** in one skill. Create a checklist, review a family map and sponsor file, organise changes in a queued case, or read a redacted Department request. It does not determine visa eligibility, application validity or travel permission. Historic or exception determinations need verification of the law for the relevant dates; document preparation can continue. No applicant documents or government source files are bundled.
