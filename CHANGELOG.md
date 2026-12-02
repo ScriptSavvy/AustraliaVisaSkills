@@ -209,3 +209,11 @@ Published version: **0.1.1** · [Release](https://github.com/ScriptSavvy/Austral
 ### 0.1.0 — 2026-11-21
 - First Resident Return visa preparation skill for subclasses 155 and 157, with travel-facility, residence, ties, absence and family evidence checks.
 - Adds document-readiness, alternative-lodgement and Department-notice preparation with explicit uncertainty handling and urgent-travel cautions.
+
+## Remaining Relative Visa
+
+Published version: **0.1.0** · [Release](https://github.com/ScriptSavvy/AustraliaVisaSkills/releases/tag/remaining_relative_visas)
+
+### 0.1.0 — 2026-12-01
+- Added one preparation workflow for offshore subclass 115 and onshore subclass 835, with separate location, visa-status, family, sponsorship and payment checks.
+- Added preparation for paper filing, queued cases, Department requests, later family changes and verification of exceptions.
