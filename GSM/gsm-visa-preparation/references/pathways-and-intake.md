@@ -1,0 +1,24 @@
+# Choose the pathway, stage and next fact
+
+Use this before a substantive check. A route is a preparation scope, never an eligibility finding. Start from the question actually asked, explain abbreviations once, and ask only for the highest-value missing fact. Follow the numbered intake in [the skill](../SKILL.md); no bulk questionnaire unless asked for. A focused answer may not need intake.
+
+| Pathway | Identify and keep separate | Load when relevant |
+|---|---|---|
+| 189 Points-tested | Independent invitation, not a national or state nomination, employer nomination, or family sponsor. Keep Hong Kong/NZ distinct. | [189](189-points-tested.md), [SkillSelect](skillselect-invitation.md), [occupation](occupation-and-assessment.md) and points. |
+| 190 nominated | Registration of Interest (ROI) or nomination application vs actual state/territory nomination vs federal visa invitation. A higher points total does not replace nomination; preserve jurisdiction, dates, pathway, code and conditions/commitments separately. | [190](190-nominated.md), [nomination](nomination-and-sponsorship.md) and points. |
+| 491 nominated / family sponsored | Ask which route only when unknown; a relative's support does not establish family sponsorship, and nominated applicants use distinct list/nomination checks. Preserve actual sponsor/relationship and state/pathway record without swapping branches. | [491](491-pathways.md), [nomination or sponsor](nomination-and-sponsorship.md), [occupation](occupation-and-assessment.md) and points. |
+| 491 combined secondary / subsequent entrant | Identify whether applying with a primary applicant or joining a person already granted 491 on primary criteria. Evidence at decision is separate from the claim enabling the application. No separate primary numerical points interview. | [491](491-pathways.md), [family evidence](family-and-document-evidence.md), [visa application](visa-application.md). |
+| 491 holder / 191 evidence handoff | Check actual grant and each person's conditions; date which legal/region version applies. Three independent ledgers for 191 handoff: visa held, tax years and actual conditions. No full 191 eligibility. | [Regional conditions](regional-conditions.md), [191 evidence](regional-191-handoff.md). |
+| Historical 489 First Provisional points | Only a dated points task; no invitations advertised, do not apply 491 criteria to old 489 or assume any current application route. | [Points rules](factor-rules.md), [coverage notes](verification-notes.md). |
+
+## Dates and handoffs
+
+1. **Pre-EOI:** intended subclass/role, exact proposed occupation, dated planned invitation scenario if needed, assessments/work/English evidence or targeted gap. Point and document preparation can be provisional. Do not claim actual invitation or use future achievements as evidence at a real earlier event.
+2. **EOI / nomination:** distinguish draft, submitted, nomination/selection and official invitation. Match material claims, changes and dates, not screenshots or filenames alone. Preserve support for claims without asking unnecessary personal facts.
+3. **Invited:** ask actual written invitation status, then its date or deadline if relevant, rather than combining the requests. Compare nominated route, code, invitation score and stated period. Prioritise time-sensitive evidence and truthful records, no promised extension or advice to substitute an occupation. Where a source is blocked, separate exact document mismatch and unresolved legal effect.
+4. **Lodged / waiting:** retain status/locations/grant/bridging records and receipt; gather only affected changes/request/deadline, family or assessment issue. Don't treat a payment receipt as submission or assume response receipt without evidence. No universal travel permission or ability to re-enter.
+5. **Granted / onward:** use actual grant holder, date, visa, conditions and chronology, not prior readiness estimates. Separate required notification/response from general record keeping. Transfer only dated relevant records or identified gaps, not recommendations as accepted outcomes.
+
+## Narrow outputs and triage
+
+Choose one next material fact (for example existing invitation status, the actual notice deadline, or a redacted matching assessment field). An elective redacted CV or a typed chronology can replace repeated employment questions when useful: duties, dates, role labels and qualifications are a starting record, not proof or an upload condition. If information is volunteered or not necessary, don't ask. An unreadable page is an evidence gap; ask for only the relevant clearer page if it would resolve the immediate question. No application/account access from this skill. For a broad task use [readiness report](../templates/readiness-report.md); for points use [points report](../templates/points-report.md). Status and privacy rules always apply.
