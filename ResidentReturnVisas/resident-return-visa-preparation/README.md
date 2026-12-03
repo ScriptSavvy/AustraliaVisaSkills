@@ -4,11 +4,11 @@
 >
 > **Content licence:** Original Immigent® materials are CC BY-NC 4.0 for non-commercial use. Keep attribution and change notices when sharing. Commercial use requires separate permission from the rights holder. See [LICENSE.txt](LICENSE.txt) and [NOTICE.md](NOTICE.md).
 
-**Version 0.1.1 · Subclasses 155 and 157**
+**Version 0.1.2 · Subclasses 155 and 157**
 
 ## Quick start: Download → Drag → Ask
 
-1. Download the skill ZIP from **Assets**, not **Source code**, once published. The first release is not yet published; if you received the local ZIP directly, use that copy.
+1. Download the skill ZIP from **Assets**, not **Source code**, on the [GitHub release page](https://github.com/ScriptSavvy/AustraliaVisaSkills/releases/tag/subclass155_157_RRV). You can also use a ZIP supplied directly.
 2. Drag the ZIP into your AI chat.
 3. Ask: “Please install this skill. Ask before replacing an existing copy. If you can’t install it, tell me whether you can use it in this chat.”
 

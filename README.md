@@ -34,9 +34,7 @@ Each published skill has its own release page with a skill ZIP attached. Use the
 
 ## Other ways to install
 
-For manual setup or terminal commands (CLI), open **Install** next to your skill in the table above.
-
-For Resident Return visas (155 and 157), see the [Resident Return installation guide](ResidentReturnVisas/resident-return-visa-preparation/INSTALL.md) for the CLI and ZIP options. The skill ZIP is not yet published.
+For manual setup or terminal commands (CLI), open **Install** next to your skill in the table above. For the downloadable ZIP, open the **Release page** in the same row and look under **Assets**.
 
 ## How to use the skills
 

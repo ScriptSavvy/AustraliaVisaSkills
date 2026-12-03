@@ -2,7 +2,7 @@
 
 ## Quick start: Download → Drag → Ask
 
-1. **Download** the Immigent® skill ZIP from **Assets**, not **Source code**, when the skill's GitHub release is published. This first release is prepared locally; if you were given the ZIP directly, use that copy. No visa documents are needed for setup.
+1. **Download** the Immigent® skill ZIP from **Assets**, not **Source code**, on the [GitHub release page](https://github.com/ScriptSavvy/AustraliaVisaSkills/releases/tag/subclass155_157_RRV). You can also use a ZIP supplied directly. No visa documents are needed for setup.
 2. **Drag** the ZIP into your AI chat.
 3. **Ask:** “Please install this skill. Ask before replacing an existing copy. If you can’t install it, tell me whether you can use it in this chat.”
 
@@ -12,7 +12,7 @@ A chat attachment alone is not persistent installation. If your app cannot extra
 
 ### CLI for supported local agents
 
-Requires Node.js and npm; Vercel's `skills` CLI 1.9.0 requires Node.js 22.20.0 or newer. This is a third-party installer: inspect the source and choose the target app and scope before running it. The repository command will find the RRV skill only after its folder is on the default branch; it doesn't install from the attached release ZIP. Run from your project for a project install, or add `-g` deliberately for user-wide scope. Review prompts and back up existing customised copies. Example for Claude Code:
+Requires Node.js and npm; Vercel's `skills` CLI 1.9.0 requires Node.js 22.20.0 or newer. This is a third-party installer: inspect the source and choose the target app and scope before running it. The repository command installs from the default branch, not from the attached release ZIP; the two may offer different versions. Run from your project for a project install, or add `-g` deliberately for user-wide scope. Review prompts and back up existing customised copies. Example for Claude Code:
 
 ```sh
 npx skills add ScriptSavvy/AustraliaVisaSkills --skill resident-return-visa-preparation --agent claude-code --copy
@@ -28,6 +28,6 @@ Extract the ZIP. Copy the entire **resident-return-visa-preparation** folder, wi
 
 In a new chat ask: “Use resident-return-visa-preparation. No personal data: explain what this skill covers and which supporting files it uses before assessment.” Check that the skill opens with both notices and does not assess an invented applicant. This is a smoke test, not legal verification.
 
-The skill can check anonymous public release metadata once on first use if online access is permitted. This is not a policy check, push alert or automatic update. If you have an older copy without that feature, check the release manually. After publication, use the per-skill tag `resident-return-visas` under Releases for the ZIP version, and compare it with the installed `SKILL.md` version. Back up and deliberately replace only this folder after checking the new version, then open a new chat and test. Undo by restoring the backup, or disable/remove only this skill using the app's controls. Do not remove applicant records. The default-branch CLI copy, release ZIP and automatic source archives can differ.
+The skill can check anonymous public release metadata once on first use if online access is permitted. This is not a policy check, push alert or automatic update. If you have v0.1.1 or earlier, check the [release page](https://github.com/ScriptSavvy/AustraliaVisaSkills/releases/tag/subclass155_157_RRV) manually: those copies may use the wrong tag or lack the check. For later versions, use the same release page (tag `subclass155_157_RRV`) and compare the ZIP version with the one in your installed `SKILL.md`. Back up and deliberately replace only this folder after checking the new version, then open a new chat and test. Undo by restoring the backup, or disable/remove only this skill using the app's controls. Do not remove applicant records. The default-branch CLI copy, release ZIP and automatic source archives can differ.
 
 Installation references checked 21 November 2026: [Vercel Skills](https://github.com/vercel-labs/skills) and [Hermes Working with Skills](https://hermes-agent.nousresearch.com/docs/guides/work-with-skills). Compatibility differs by host. No vendor or government endorsement is implied.
