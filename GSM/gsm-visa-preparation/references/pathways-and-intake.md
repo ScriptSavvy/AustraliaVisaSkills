@@ -1,6 +1,6 @@
 # Choose the pathway, stage and next fact
 
-Use this before a substantive check. A route is a preparation scope, never an eligibility finding. Start from the question actually asked, explain abbreviations once, and ask only for the highest-value missing fact. Follow the numbered intake in [the skill](../SKILL.md); no bulk questionnaire unless asked for. A focused answer may not need intake.
+Use this before a substantive check. A route is a preparation scope, never an eligibility finding. Decide whether the applicant is asking for a personal pathway assessment or only a general explanation or isolated evidence check. Explain abbreviations once and follow the numbered intake in [the skill](../SKILL.md). A focused factual answer may not need intake.
 
 | Pathway | Identify and keep separate | Load when relevant |
 |---|---|---|
@@ -10,6 +10,30 @@ Use this before a substantive check. A route is a preparation scope, never an el
 | 491 combined secondary / subsequent entrant | Identify whether applying with a primary applicant or joining a person already granted 491 on primary criteria. Evidence at decision is separate from the claim enabling the application. No separate primary numerical points interview. | [491](491-pathways.md), [family evidence](family-and-document-evidence.md), [visa application](visa-application.md). |
 | 491 holder / 191 evidence handoff | Check actual grant and each person's conditions; date which legal/region version applies. Three independent ledgers for 191 handoff: visa held, tax years and actual conditions. No full 191 eligibility. | [Regional conditions](regional-conditions.md), [191 evidence](regional-191-handoff.md). |
 | Historical 489 First Provisional points | Only a dated points task; no invitations advertised, do not apply 491 criteria to old 489 or assume any current application route. | [Points rules](factor-rules.md), [coverage notes](verification-notes.md). |
+
+## Points first for a personal pathway assessment
+
+1. For a primary 189 Points-tested, 190 or 491 personal pathway assessment, including “Which occupation/nomination pathway could I use?”, run the provisional Schedule 6D comparison before detailed occupation, skills-assessment, nomination, sponsorship or other pathway intake. Reuse supplied facts and a substantiated points check for the same route, dates and evidence if available; an applicant's stated total or an EOI score alone is not that check. If comparing routes, label and assess each route separately. When necessary, clarify the route, role, invitation status and relevant date, one fact at a time. Give urgent deadline or lawful-status cautions first; a general explanation, isolated document check or 491 secondary or post-grant task does not require a primary points interview.
+2. Follow [factor rules](factor-rules.md), [source refresh](source-refresh.md), [coverage and conflicts](verification-notes.md) and [evidence checks](evidence-checks.md). Read additional triggered references before assigning affected points. During this phase ask only questions needed to identify the applicable targets or score the factors. A narrow occupation, assessment, nomination or sponsorship fact may be needed for a factor. Do not turn that dependency into full topic intake. For pre-invitation planning keep possible nomination or sponsorship points in an expressly conditional scenario until the relevant factor is supported; do not require an actual invitation or nomination merely to model a planning scenario. Compare to the applicable federal qualifying score and, where there is an actual invitation, separately to its written score. Do not use state ranking or past invitation rounds as either target.
+3. State the points result before proceeding with detailed pathway intake:
+   - **Provisionally meets the points target(s):** the evidence supports the comparison to each applicable, verified target without relying on unverified points. Say which comparison(s) this covers, and continue to the other federal and route-specific checks. It is not an invitation, official score or overall result.
+   - **Shortfall:** a complete supported estimate or the upper end of a complete, defensible range is below an applicable verified target. Name the failed comparison and quantify the supported shortfall (or minimum shortfall for the range). Pause routine pathway intake for that route; lead with the realistic next action or a separately assessed alternative. Do not report a below-target partial subtotal as a confirmed shortfall.
+   - **Needs verification:** the conclusion depends on missing facts, conditional points, unavailable sources, a partial range or an unverified target. Show the supported subtotal or clearly labelled scenario if calculable and the exact gap. If one comparison is supported but another is unresolved or below target, show each separately. Ask for the next score-changing fact, if obtainable, and do not progress to routine pathway intake or a positive overall finding while the comparison is blocked.
+
+If a points comparison cannot be completed or is below target, independently supported document help or general topic guidance can still be given without advancing the personal pathway assessment. Keep the points blocker visible when it affects the answer. Use [conditional ranges](scenario-ranges.md) to avoid treating unknowns as zero, counting incompatible alternatives, or treating an optimistic scenario as a pass.
+
+## Federal reminder for a selected topic
+
+Show one short, case-specific reminder in the first reply when the applicant selects or switches to one of these topics. If points must come first, give the reminder without starting unrelated topic intake; if the request is only general or document-specific, give the direct answer first. Name the actual subclass and branch if known. If unknown, state the scope condition rather than guessing; use the next numbered question for the route only if it changes the task. Do not repeat the whole checklist on follow-ups.
+
+| Selected topic | What the reminder needs to say for primary pathways |
+|---|---|
+| Occupation | Use the federal occupation rules for the exact subclass and, for 491, the nominated or family-sponsored branch. A state list or a matching job title does not establish federal occupation coverage, a suitable skills assessment, or sufficient points. |
+| Skills assessment | A suitable assessment for the exact nominated occupation, from the relevant authority and meeting the applicable timing requirements, is a separate federal check for that pathway. A positive assessment does not establish the federal points target, nomination or sponsorship where required, or other visa criteria. |
+| State or territory nomination | For 190 or nominated 491, meeting a jurisdiction's criteria or obtaining nomination does not establish the federal points requirement, occupation/assessment checks or visa invitation. The points test does not replace nomination. For 189 Points-tested, do not imply state nomination is required or earns points for that route. |
+| Family sponsorship | For family-sponsored primary 491, a relative's offer or evidence of relationship does not prove accepted sponsorship, enough points, or that other federal requirements are met. Do not apply the primary family-sponsor or points checks to a 491 subsequent entrant. |
+
+Use the actual subclass and linked occupation, assessment, nomination or sponsorship references for precise requirements and exceptions. In a joined review, check each applicable requirement on its own evidence, while explaining interactions such as conditional nomination points. Lead with what blocks the next step, not a blanket statement that the applicant qualifies.
 
 ## Dates and handoffs
 

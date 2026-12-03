@@ -8,7 +8,7 @@ Start with [the common usage guide](COMMON-USAGE.md) for privacy, what the agent
 
 ## Example requests
 
-- **Focused skills assessment:** “Use gsm-visa-preparation. For a 189 Points-tested application, explain which date I should use when checking whether my skills assessment is still usable. Do not estimate my points.”
+- **Focused skills assessment:** “Use gsm-visa-preparation. Explain the general date rules for checking a skills assessment for subclass 189 Points-tested. Do not assess my personal pathway.”
 - **Planning:** “Use gsm-visa-preparation to prepare a provisional 190 points breakdown and show which claims need better evidence. I have not been invited.”
 - **Invitation review:** “Compare the occupation codes in my redacted 491 family-sponsored invitation and assessment. Tell me what matches, what does not, and the next action.”
 - **Application checklist:** “Prepare a 491 subsequent entrant checklist. Separate what the joining applicant needs from the evidence about the original 491 holder.”
@@ -17,7 +17,9 @@ Start with [the common usage guide](COMMON-USAGE.md) for privacy, what the agent
 
 ## What you receive
 
-For a focused question, expect the direct finding, reason and next action. For a broad review, expect separate findings by stage and only the relevant required checks. The agent should show opening notices and, if it needs details, explain the flow once and ask one numbered question at a time. If you skip an answer, the affected check stays unresolved. A redacted CV or typed chronology is optional and is not proof of qualifying employment. Regional evidence requires actual dated locations and conditions, not just an employer address.
+For a personal review of a primary 189 Points-tested, 190 or 491 pathway, the agent starts with the provisional points test. It explains a shortfall or what is needed to check an uncertain score before going into other parts of the pathway. An isolated document check or general question can be answered directly. A 491 subsequent entrant does not have a separate primary points test. When you select occupation, skills assessment, nomination or sponsorship, expect a short reminder about the separate federal requirements for that visa. A joined review shows each relevant requirement separately, including what still blocks progress or has not been checked. Meeting the points target does not mean the rest of the requirements are met.
+
+The agent should show opening notices and, if it needs details, explain the flow once and ask one numbered question at a time. If you skip an answer, the affected check stays unresolved. A redacted CV or typed chronology is optional and is not proof of qualifying employment. Regional evidence requires actual dated locations and conditions, not just an employer address.
 
 **Ready** means ready only for the named preparation check. **Missing**, **Needs correction**, **Needs verification**, and **Not applicable** are different. A provisional estimate is not an invitation, an official assessed score or permission to claim uncertain points. No source conflict is solved by picking the more favourable wording. Use the actual document or source named in the result; if a record or service is unavailable the agent can still help plan independent steps.
 

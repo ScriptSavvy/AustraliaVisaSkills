@@ -6,7 +6,7 @@
 
 ## Main findings and next actions
 
-Use a short answer first. State the most important supported finding, its effect on the named preparation task, and the smallest useful next action. Name an actual deadline separately if supported. Do not invent urgency or guarantee readiness. No score, eligibility, validity or likely approval beyond the requested and supported preparation scope.
+Use a short answer first. State the most important supported finding, its effect on the named preparation task, and the smallest useful next action. For a personal primary points-tested review, show the provisional points result and each applicable target comparison, including a separate written invitation score where relevant. If points are not the only blocker, name the other confirmed blockers or material gaps here too. Name an actual deadline separately if supported. Do not invent urgency or guarantee readiness. No score, eligibility, validity or likely approval beyond the requested and supported preparation scope.
 
 ## Scope checked
 
@@ -14,7 +14,7 @@ Subclass and branch, actor (primary/secondary/holder), stage, material event dat
 
 ## Findings by stage
 
-Use a single row per material check, not all hypothetical branches. State common limits in one line. Assess presence, readability, completeness, consistency, currency and compliance separately; show case-specific differences. Use **Ready for the stated preparation check**, **Missing**, **Needs correction**, **Needs verification**, or **Not applicable** with reason and scope. Bulleted alternatives are possible, not confirmed requirements. A possible concern is not a confirmed discrepancy.
+Use a single row per material check, not all hypothetical branches. In a joined review keep points, federal occupation, skills assessment, nomination or sponsorship, written invitation and other applicable stage-specific requirements separate; show how any dependent claims affect points without treating the checks as interchangeable. Identify checks not reached because of the points result or otherwise outside the review as **not checked**, not as satisfied or **Not applicable**. State common limits in one line. Assess presence, readability, completeness, consistency, currency and compliance separately; show case-specific differences. Use **Ready for the stated preparation check**, **Missing**, **Needs correction**, **Needs verification**, or **Not applicable** with reason and scope. Bulleted alternatives are possible, not confirmed requirements. A possible concern is not a confirmed discrepancy.
 
 | Stage / check | Evidence and date | Status and practical effect | Next action / controlling source |
 |---|---|---|---|
